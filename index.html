@@ -29,8 +29,8 @@ table{width:100%;border-collapse:collapse;font-size:.85rem}th,td{padding:8px;bor
 <nav id="nav"></nav><main id="main"></main><div id="toast"></div><button class="btn" id="inst" onclick="pasang()">⬇ Pasang Aplikasi</button>
 <script>
 // KONFIGURASI APLIKASI — ubah IS_PREVIEW ke false setelah mengisi URL & ANON KEY Supabase
-const IS_PREVIEW=true;
-const SUPABASE_URL="URL_SUPABASE_ANDA",SUPABASE_ANON_KEY="ANON_KEY_ANDA",ADMIN_EMAIL="kalaamerta.production@gmail.com";
+const IS_PREVIEW=false;
+const SUPABASE_URL="https://iwsyrbktuocwfbzybnrk.supabase.co"sb_publishable_gDtX9bFyE6itmL3HV1aD1Q_5Z20-maR",ADMIN_EMAIL="kalaamerta.production@gmail.com";
 const PAKET=["Kala Cinta","Kala Rindu","Kala Hati","Custom Wedding"],BANK=["BRI","BCA","Bank Lampung"];
 const $=s=>document.querySelector(s),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const sb=IS_PREVIEW?null:supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
